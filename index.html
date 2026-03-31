@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive portfolio website for Malik Hadeed ur Rehman, Web Developer and Creative Designer.">
+    <title>Malik Hadeed ur Rehman | Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+    <!-- Navbar Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Malik</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-2 order-lg-1 fade-in-up">
+                        <span class="section-tag">Welcome to my portfolio</span>
+                        <h1>Hi, I'm <span>Malik Hadeed ur Rehman</span></h1>
+                        <h2>Web Developer | Creative Designer</h2>
+                        <p>
+                            I'm a passionate web developer who loves building modern, responsive, and user-friendly websites that blend creativity with real functionality.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="#projects" class="btn btn-brand">View Projects</a>
+                            <a href="#contact" class="btn btn-outline-brand">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2 text-center fade-in-up delay-1">
+                        <div class="hero-image-wrapper mx-auto">
+                            <img src="image\Capture.PNG" alt="Profile placeholder image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding about-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">About Me</span>
+                    <h2>Turning ideas into polished digital experiences</h2>
+                    <p>
+                        I combine technical skills, creative thinking, and a client-focused approach to craft websites that look professional and perform smoothly.
+                    </p>
+                </div>
+
+                <div class="row align-items-center g-5 mt-2">
+                    <div class="col-lg-5">
+                        <div class="about-image-card">
+                            <img src="image\laptop.avif" alt="Developer working on a laptop">
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="about-content">
+                            <p>
+                                I'm <strong>Malik Hadeed ur Rehman</strong>, a <strong>BSCS student</strong> and dedicated <strong>Web Developer</strong> with a passion for building engaging online experiences.
+                            </p>
+                            <p>
+                                My skill set includes <strong>Web Development</strong>, productive use of <strong>AI tools</strong>, visual design with <strong>Adobe Illustrator</strong>, and practical experience in <strong>Freelancing</strong> with a strong focus on communication and quality.
+                            </p>
+
+                            <div class="row g-3 mt-3">
+                                <div class="col-sm-6">
+                                    <div class="skill-box">
+                                        <i class="fa-solid fa-code"></i>
+                                        <span>Web Development</span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="skill-box">
+                                        <i class="fa-solid fa-robot"></i>
+                                        <span>AI Tools</span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="skill-box">
+                                        <i class="fa-solid fa-pen-nib"></i>
+                                        <span>Adobe Illustrator</span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="skill-box">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        <span>Freelancing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding projects-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">My Projects</span>
+                    <h2>Selected work that reflects quality and creativity</h2>
+                    <p>
+                        Here are a few sample projects that highlight my approach to responsive layouts, modern UI design, and clean presentation.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card project-card h-100 border-0">
+                            <img src="image\layers.PNG" class="card-img-top" alt="Layers Bakery website preview">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Product Website</h5>
+                                <p class="card-text">
+                                    A delightful bakery e-commerce platform featuring product showcases, online ordering, and seamless user experience for pastry lovers.
+                                </p>
+                                <a href="https://hadeedm.github.io/Layers-Bakery/layers-bakery.html" target="_blank" class="btn btn-brand mt-auto">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card project-card h-100 border-0">
+                            <img src="image\movies.PNG" class="card-img-top" alt="Movie entertainment website preview">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Entertainment Website</h5>
+                                <p class="card-text">
+                                    A dynamic movie entertainment platform showcasing films, reviews, and ratings with an intuitive interface for cinephiles.
+                                </p>
+                                <a href="https://hadeedm.github.io/Movie-Website/movie.html" target="_blank" class="btn btn-brand mt-auto">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 mx-md-auto">
+                        <div class="card project-card h-100 border-0">
+                            <img src="image\hadixxart.PNG" class="card-img-top" alt="Hadi XX Art portfolio preview">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">E-Commerce Website</h5>
+                                <p class="card-text">
+                                    An artistic portfolio showcasing creative works, artistic vision, and portfolio collection with a modern visual design.
+                                </p>
+                                <a href="https://hadeedm.github.io/Hadixxart/hadixxart.html" target="_blank" class="btn btn-brand mt-auto">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Clients Choose Me Section -->
+        <section class="section-padding features-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Why Clients Choose Me</span>
+                    <h2>Focused on value, quality, and client trust</h2>
+                    <p>
+                        My work style is built around reliability, creativity, and delivering results that help clients feel confident in their online presence.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="feature-box text-center h-100">
+                            <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h5>Fast Delivery</h5>
+                            <p>Projects are handled efficiently without compromising on design or detail.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="feature-box text-center h-100">
+                            <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <h5>Responsive Design</h5>
+                            <p>Every layout is optimized to look clean and perform well on all devices.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="feature-box text-center h-100">
+                            <div class="feature-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <h5>Creative Ideas</h5>
+                            <p>Fresh visuals and thoughtful design choices help each project stand out.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="feature-box text-center h-100">
+                            <div class="feature-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                            <h5>Client Satisfaction</h5>
+                            <p>Clear communication and quality work remain the priority from start to finish.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Reviews Section -->
+        <section id="reviews" class="section-padding reviews-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Client Reviews</span>
+                    <h2>What clients say about my work</h2>
+                    <p>
+                        Feedback matters, and these testimonials reflect the trust, professionalism, and value I aim to provide.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>
+                                “Malik delivered a professional and responsive website that exceeded expectations. Communication was smooth and the final design looked fantastic.”
+                            </p>
+                            <h6 class="mb-0">Sarah Khan</h6>
+                            <small>Startup Owner</small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>
+                                “Creative, reliable, and quick to respond. The website was clean, modern, and perfectly optimized for mobile devices.”
+                            </p>
+                            <h6 class="mb-0">Ahmed Raza</h6>
+                            <small>Business Consultant</small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 mx-md-auto">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>
+                                “A great experience from start to finish. Malik turned ideas into a polished portfolio that feels modern and user-friendly.”
+                            </p>
+                            <h6 class="mb-0">Hina Malik</h6>
+                            <small>Freelance Client</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-tag">Contact Me</span>
+                    <h2>Let's discuss your next project</h2>
+                    <p>
+                        Have an idea, a business goal, or a design concept in mind? Feel free to reach out and let's create something meaningful together.
+                    </p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-5">
+                        <div class="contact-card h-100">
+                            <h4 class="mb-4">Get in touch</h4>
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h6>Email</h6>
+                                    <p>malikhadeed36@example.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h6>Phone</h6>
+                                    <p>+92 324 0503144</p>
+                                </div>
+                            </div>
+                            <div class="contact-item mb-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h6>Location</h6>
+                                    <p>Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-form-wrapper h-100">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label">Name</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Your name">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Your email">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" rows="6" placeholder="Write your message"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-brand">Submit Message</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 Malik Hadeed ur Rehman. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <a href="#home" class="scroll-top" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
